@@ -1,0 +1,46 @@
+{
+ "chain_id": 4663,
+ "token": "0x09a8af3c00dc4fe4f944611daa5fc45c7e5e5f67",
+ "created_block": 126586046,
+ "head": 126599459,
+ "burns": [
+  {
+   "to": "dead",
+   "block": 126587043,
+   "tx": "0x58fe84e0d150fa938bb06dfbf67766bfea7972b603ae64ede78e0443c1243dfd",
+   "from": "0xa5881ed84f90ea5745f6154a365f901abdd66092",
+   "amount": 5740664.023199385,
+   "time": 1796048918
+  },
+  {
+   "to": "dead",
+   "block": 126591544,
+   "tx": "0x929d19054761404827f61b4aaa724213ac85b3b10cc88178ba202efae86209a8",
+   "from": "0xa5881ed84f90ea5745f6154a365f901abdd66092",
+   "amount": 1075146.4351670102,
+   "time": 1796049374
+  },
+  {
+   "to": "dead",
+   "block": 126597160,
+   "tx": "0x2ce37033df1d9be975f9ee82e3fc67852a3c16895948086f899828a483f67859",
+   "from": "0xa5881ed84f90ea5745f6154a365f901abdd66092",
+   "amount": 468372.4801018533,
+   "time": 1796049935
+  },
+  {
+   "to": "dead",
+   "block": 126599271,
+   "tx": "0x66e9da9e01168bfb6ed2aabd28a3e1bf648f7fb11bd6ba7404d06c40ca8f93eb",
+   "from": "0xa5881ed84f90ea5745f6154a365f901abdd66092",
+   "amount": 900392.1187770797,
+   "time": 1796050145
+  }
+ ],
+ "first_mint_to": [
+  "0x9e977704170b9f12957d951247dcefcd40fc9996"
+ ],
+ "first_mint_amount": [
+  1000000000.0
+ ]
+}

@@ -1,0 +1,1378 @@
+{
+  "nonce": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "nonce": "412d2705cfa05c979db7801fcda83383",
+      "domains": [
+        "localhost:3000",
+        "localhost:8080"
+      ],
+      "chainIds": [
+        31337
+      ]
+    }
+  },
+  "me": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "b0a201e7-35f8-44f8-abf9-cfbc6d37e281",
+      "kind": "user",
+      "name": null,
+      "frozen": false,
+      "acting_as": null,
+      "wallets": [
+        {
+          "address": "0xedef3aa0b893d4737ccaac5b58de7854c10eea01",
+          "kind": "eoa",
+          "verified_at": "2026-11-27T00:32:58.654Z"
+        }
+      ],
+      "orgs": [],
+      "admin_role": null,
+      "deposit": {
+        "account_ref": "0x00000000000000000000000000000000b0a201e735f844f8abf9cfbc6d37e281",
+        "vaults": [],
+        "address": null
+      }
+    }
+  },
+  "balance": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "available": {
+        "micro": "25000000",
+        "usd": 25
+      },
+      "held": {
+        "micro": "0",
+        "usd": 0
+      },
+      "withdrawing": {
+        "micro": "0",
+        "usd": 0
+      },
+      "discount_bps": 0
+    }
+  },
+  "chat": {
+    "status": 200,
+    "headers": {
+      "x-hollow-call-id": "9bc049b6-8ad0-4da2-8850-448ee45b5810",
+      "x-hollow-cost-micro": "12",
+      "x-hollow-receipt-leaf": "0x6d5d4a971ec9ea009d0c1c98dc1fa055b73420e4855d8d12571426889e282a65"
+    },
+    "body": {
+      "id": "chatcmpl-9bc049b68ad04da28850448ee45b5810",
+      "object": "chat.completion",
+      "created": 1795739579,
+      "model": "hollow-echo-pro",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "echo: hello"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 6,
+        "completion_tokens": 2,
+        "total_tokens": 8
+      },
+      "hollow": {
+        "call_id": "9bc049b6-8ad0-4da2-8850-448ee45b5810",
+        "cost_micro": "12",
+        "status": "settled",
+        "receipt": {
+          "callId": "0xedaf4355711038d1fa937867ca2895cb745df6e62f39fcf9193e286465d82ecc",
+          "accountHash": "0xf73d9c062fb2c7e3d43fd6f3ac05279f4e84f4229936ee3a069207319e9e5637",
+          "model": "hollow-echo-pro",
+          "priceVersion": 1,
+          "tokIn": "6",
+          "tokOut": "2",
+          "units": "0",
+          "costMicro": "12",
+          "epoch": "20784"
+        },
+        "leaf": "0x6d5d4a971ec9ea009d0c1c98dc1fa055b73420e4855d8d12571426889e282a65"
+      }
+    }
+  },
+  "chatStream": {
+    "status": 200,
+    "headers": {
+      "x-hollow-call-id": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36"
+    },
+    "body": "data: {\"id\":\"chatcmpl-3a8a9b7e7ea04e63bfb2e84933b75d36\",\"object\":\"chat.completion.chunk\",\"created\":1795739579,\"model\":\"hollow-echo\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"finish_reason\":null}]}\n\ndata: {\"id\":\"chatcmpl-3a8a9b7e7ea04e63bfb2e84933b75d36\",\"object\":\"chat.completion.chunk\",\"created\":1795739579,\"model\":\"hollow-echo\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"echo:\"},\"finish_reason\":null}]}\n\ndata: {\"id\":\"chatcmpl-3a8a9b7e7ea04e63bfb2e84933b75d36\",\"object\":\"chat.completion.chunk\",\"created\":1795739579,\"model\":\"hollow-echo\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\" hello\"},\"finish_reason\":null}]}\n\ndata: {\"id\":\"chatcmpl-3a8a9b7e7ea04e63bfb2e84933b75d36\",\"object\":\"chat.completion.chunk\",\"created\":1795739579,\"model\":\"hollow-echo\",\"choices\":[{\"index\":0,\"delta\":{},\"finish_reason\":\"stop\"}]}\n\ndata: {\"id\":\"chatcmpl-3a8a9b7e7ea04e63bfb2e84933b75d36\",\"object\":\"chat.completion.chunk\",\"created\":1795739579,\"model\":\"hollow-echo\",\"choices\":[],\"usage\":{\"prompt_tokens\":6,\"completion_tokens\":2,\"total_tokens\":8}}\n\n: receipt {\"call_id\":\"3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36\",\"cost_micro\":\"1\",\"status\":\"settled\",\"receipt\":{\"callId\":\"0x30ac52b88eb9f7316ffd53f20e2ffaa5bea0ac9227c8c68cdb19fa00893514cc\",\"accountHash\":\"0xf73d9c062fb2c7e3d43fd6f3ac05279f4e84f4229936ee3a069207319e9e5637\",\"model\":\"hollow-echo\",\"priceVersion\":1,\"tokIn\":\"6\",\"tokOut\":\"2\",\"units\":\"0\",\"costMicro\":\"1\",\"epoch\":\"20784\"},\"leaf\":\"0xc2309b708a9c034f59f8d2e84555065676c3226f2b73f8cae199a19e1dc907a4\"}\n\ndata: [DONE]\n\n"
+  },
+  "messages": {
+    "status": 200,
+    "headers": {
+      "x-hollow-call-id": "55c87062-4ae8-48f3-85d3-8d511aff07f7",
+      "x-hollow-cost-micro": "1",
+      "x-hollow-receipt-leaf": "0x25ec7aa060ba3882d5221f21a83a6a316aff314dd05d31fbbfc0f3ea2911d518"
+    },
+    "body": {
+      "id": "msg_55c870624ae848f385d38d511aff07f7",
+      "type": "message",
+      "role": "assistant",
+      "model": "hollow-echo",
+      "content": [
+        {
+          "type": "text",
+          "text": "echo: hello"
+        }
+      ],
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+        "input_tokens": 6,
+        "output_tokens": 2
+      }
+    }
+  },
+  "embeddings": {
+    "status": 200,
+    "headers": {
+      "x-hollow-call-id": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639",
+      "x-hollow-cost-micro": "1",
+      "x-hollow-receipt-leaf": "0x6a6428fc10b5122b058001aa8f593d7a2afd085f7ac1b776249eb406ef54160e"
+    },
+    "body": {
+      "object": "list",
+      "model": "hollow-embed",
+      "data": [
+        {
+          "object": "embedding",
+          "index": 0,
+          "embedding": [
+            -0.65625,
+            0.890625,
+            -0.3984375,
+            0.453125,
+            -0.2578125,
+            0.375,
+            0.2734375,
+            -0.890625,
+            -0.703125,
+            0.8125,
+            -0.5390625,
+            -0.671875,
+            0.5390625,
+            0.4453125,
+            0.765625,
+            0.234375
+          ]
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2,
+        "total_tokens": 2
+      },
+      "hollow": {
+        "call_id": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639",
+        "cost_micro": "1",
+        "status": "settled",
+        "receipt": {
+          "callId": "0x8872eba5724efff8a4819fa001ab6344e45beb881cba3fcd60309bbdd4e62acd",
+          "accountHash": "0xf73d9c062fb2c7e3d43fd6f3ac05279f4e84f4229936ee3a069207319e9e5637",
+          "model": "hollow-embed",
+          "priceVersion": 1,
+          "tokIn": "2",
+          "tokOut": "0",
+          "units": "0",
+          "costMicro": "1",
+          "epoch": "20784"
+        },
+        "leaf": "0x6a6428fc10b5122b058001aa8f593d7a2afd085f7ac1b776249eb406ef54160e"
+      }
+    }
+  },
+  "outgoing": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "model": "claude-sonnet-5.5",
+      "host_adapter": "anthropic",
+      "request": {
+        "url": "https://api.anthropic.com/v1/messages",
+        "method": "POST",
+        "headers": {
+          "x-api-key": "<pooled key, the same for every user>",
+          "anthropic-version": "(set by the official SDK)",
+          "Content-Type": "application/json",
+          "anthropic-beta": "server-side-fallback-2026-07-01"
+        },
+        "body": {
+          "model": "claude-sonnet-5-5",
+          "max_tokens": 4096,
+          "messages": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "hi"
+                }
+              ]
+            }
+          ],
+          "output_config": {
+            "effort": "medium"
+          },
+          "fallbacks": "default"
+        }
+      },
+      "dropped_fields": [
+        "user",
+        "metadata"
+      ],
+      "not_sent": [
+        "your IP address",
+        "your API key or session",
+        "your wallet address",
+        "the `user` field",
+        "request headers"
+      ]
+    }
+  },
+  "ledger": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "id": "20",
+          "kind": "settle",
+          "bucket": "held",
+          "amount": {
+            "micro": "-1",
+            "usd": -0.000001
+          },
+          "at": "2026-11-27T00:32:59.540Z",
+          "meta": {
+            "cost": "1",
+            "callId": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "19",
+          "kind": "hold",
+          "bucket": "held",
+          "amount": {
+            "micro": "1",
+            "usd": 0.000001
+          },
+          "at": "2026-11-27T00:32:59.536Z",
+          "meta": {
+            "model": "hollow-embed",
+            "callId": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639"
+          }
+        },
+        {
+          "id": "18",
+          "kind": "hold",
+          "bucket": "available",
+          "amount": {
+            "micro": "-1",
+            "usd": -0.000001
+          },
+          "at": "2026-11-27T00:32:59.536Z",
+          "meta": {
+            "model": "hollow-embed",
+            "callId": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639"
+          }
+        },
+        {
+          "id": "16",
+          "kind": "settle",
+          "bucket": "held",
+          "amount": {
+            "micro": "-5",
+            "usd": -0.000005
+          },
+          "at": "2026-11-27T00:32:59.523Z",
+          "meta": {
+            "cost": "1",
+            "callId": "55c87062-4ae8-48f3-85d3-8d511aff07f7",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "15",
+          "kind": "settle",
+          "bucket": "available",
+          "amount": {
+            "micro": "4",
+            "usd": 0.000004
+          },
+          "at": "2026-11-27T00:32:59.523Z",
+          "meta": {
+            "cost": "1",
+            "callId": "55c87062-4ae8-48f3-85d3-8d511aff07f7",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "14",
+          "kind": "hold",
+          "bucket": "held",
+          "amount": {
+            "micro": "5",
+            "usd": 0.000005
+          },
+          "at": "2026-11-27T00:32:59.517Z",
+          "meta": {
+            "model": "hollow-echo",
+            "callId": "55c87062-4ae8-48f3-85d3-8d511aff07f7"
+          }
+        },
+        {
+          "id": "13",
+          "kind": "hold",
+          "bucket": "available",
+          "amount": {
+            "micro": "-5",
+            "usd": -0.000005
+          },
+          "at": "2026-11-27T00:32:59.517Z",
+          "meta": {
+            "model": "hollow-echo",
+            "callId": "55c87062-4ae8-48f3-85d3-8d511aff07f7"
+          }
+        },
+        {
+          "id": "11",
+          "kind": "settle",
+          "bucket": "held",
+          "amount": {
+            "micro": "-5",
+            "usd": -0.000005
+          },
+          "at": "2026-11-27T00:32:59.458Z",
+          "meta": {
+            "cost": "1",
+            "callId": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "10",
+          "kind": "settle",
+          "bucket": "available",
+          "amount": {
+            "micro": "4",
+            "usd": 0.000004
+          },
+          "at": "2026-11-27T00:32:59.458Z",
+          "meta": {
+            "cost": "1",
+            "callId": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "9",
+          "kind": "hold",
+          "bucket": "held",
+          "amount": {
+            "micro": "5",
+            "usd": 0.000005
+          },
+          "at": "2026-11-27T00:32:59.434Z",
+          "meta": {
+            "model": "hollow-echo",
+            "callId": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36"
+          }
+        },
+        {
+          "id": "8",
+          "kind": "hold",
+          "bucket": "available",
+          "amount": {
+            "micro": "-5",
+            "usd": -0.000005
+          },
+          "at": "2026-11-27T00:32:59.434Z",
+          "meta": {
+            "model": "hollow-echo",
+            "callId": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36"
+          }
+        },
+        {
+          "id": "6",
+          "kind": "settle",
+          "bucket": "held",
+          "amount": {
+            "micro": "-66",
+            "usd": -0.000066
+          },
+          "at": "2026-11-27T00:32:59.416Z",
+          "meta": {
+            "cost": "12",
+            "callId": "9bc049b6-8ad0-4da2-8850-448ee45b5810",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "5",
+          "kind": "settle",
+          "bucket": "available",
+          "amount": {
+            "micro": "54",
+            "usd": 0.000054
+          },
+          "at": "2026-11-27T00:32:59.416Z",
+          "meta": {
+            "cost": "12",
+            "callId": "9bc049b6-8ad0-4da2-8850-448ee45b5810",
+            "overage": "0"
+          }
+        },
+        {
+          "id": "4",
+          "kind": "hold",
+          "bucket": "held",
+          "amount": {
+            "micro": "66",
+            "usd": 0.000066
+          },
+          "at": "2026-11-27T00:32:59.366Z",
+          "meta": {
+            "model": "hollow-echo-pro",
+            "callId": "9bc049b6-8ad0-4da2-8850-448ee45b5810"
+          }
+        },
+        {
+          "id": "3",
+          "kind": "hold",
+          "bucket": "available",
+          "amount": {
+            "micro": "-66",
+            "usd": -0.000066
+          },
+          "at": "2026-11-27T00:32:59.366Z",
+          "meta": {
+            "model": "hollow-echo-pro",
+            "callId": "9bc049b6-8ad0-4da2-8850-448ee45b5810"
+          }
+        },
+        {
+          "id": "1",
+          "kind": "deposit",
+          "bucket": "available",
+          "amount": {
+            "micro": "25000000",
+            "usd": 25
+          },
+          "at": "2026-11-27T00:32:58.679Z",
+          "meta": {}
+        }
+      ],
+      "next": null
+    }
+  },
+  "usage": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "day": "2026-11-27",
+          "model": "hollow-echo",
+          "calls": 2,
+          "cost": {
+            "micro": "2",
+            "usd": 0.000002
+          },
+          "list_cost": null,
+          "tokens_in": "12",
+          "tokens_out": "4",
+          "units": "0"
+        },
+        {
+          "day": "2026-11-27",
+          "model": "hollow-echo-pro",
+          "calls": 1,
+          "cost": {
+            "micro": "12",
+            "usd": 0.000012
+          },
+          "list_cost": null,
+          "tokens_in": "6",
+          "tokens_out": "2",
+          "units": "0"
+        },
+        {
+          "day": "2026-11-27",
+          "model": "hollow-embed",
+          "calls": 1,
+          "cost": {
+            "micro": "1",
+            "usd": 0.000001
+          },
+          "list_cost": null,
+          "tokens_in": "2",
+          "tokens_out": "0",
+          "units": "0"
+        }
+      ]
+    }
+  },
+  "activity": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "id": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639",
+          "model_id": "hollow-embed",
+          "kind": "embedding",
+          "source": "app",
+          "status": "settled",
+          "tok_in": "2",
+          "tok_out": "0",
+          "units": "0",
+          "cost_micro": "1",
+          "list_cost_micro": null,
+          "discount_bps": 0,
+          "epoch": "20784",
+          "created_at": "2026-11-27T00:32:59.536Z",
+          "key_name": null,
+          "leaf": "0x6a6428fc10b5122b058001aa8f593d7a2afd085f7ac1b776249eb406ef54160e"
+        },
+        {
+          "id": "55c87062-4ae8-48f3-85d3-8d511aff07f7",
+          "model_id": "hollow-echo",
+          "kind": "chat",
+          "source": "app",
+          "status": "settled",
+          "tok_in": "6",
+          "tok_out": "2",
+          "units": "0",
+          "cost_micro": "1",
+          "list_cost_micro": null,
+          "discount_bps": 0,
+          "epoch": "20784",
+          "created_at": "2026-11-27T00:32:59.517Z",
+          "key_name": null,
+          "leaf": "0x25ec7aa060ba3882d5221f21a83a6a316aff314dd05d31fbbfc0f3ea2911d518"
+        },
+        {
+          "id": "3a8a9b7e-7ea0-4e63-bfb2-e84933b75d36",
+          "model_id": "hollow-echo",
+          "kind": "chat",
+          "source": "app",
+          "status": "settled",
+          "tok_in": "6",
+          "tok_out": "2",
+          "units": "0",
+          "cost_micro": "1",
+          "list_cost_micro": null,
+          "discount_bps": 0,
+          "epoch": "20784",
+          "created_at": "2026-11-27T00:32:59.434Z",
+          "key_name": null,
+          "leaf": "0xc2309b708a9c034f59f8d2e84555065676c3226f2b73f8cae199a19e1dc907a4"
+        },
+        {
+          "id": "9bc049b6-8ad0-4da2-8850-448ee45b5810",
+          "model_id": "hollow-echo-pro",
+          "kind": "chat",
+          "source": "api",
+          "status": "settled",
+          "tok_in": "6",
+          "tok_out": "2",
+          "units": "0",
+          "cost_micro": "12",
+          "list_cost_micro": null,
+          "discount_bps": 0,
+          "epoch": "20784",
+          "created_at": "2026-11-27T00:32:59.366Z",
+          "key_name": "fixture",
+          "leaf": "0x6d5d4a971ec9ea009d0c1c98dc1fa055b73420e4855d8d12571426889e282a65"
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "call_id": "0689511a-f8ab-4d47-9e69-fc5c7c5a2639",
+      "epoch": "20784",
+      "fields": {
+        "epoch": "20784",
+        "model": "hollow-embed",
+        "tokIn": "2",
+        "units": "0",
+        "callId": "0x8872eba5724efff8a4819fa001ab6344e45beb881cba3fcd60309bbdd4e62acd",
+        "tokOut": "0",
+        "costMicro": "1",
+        "accountHash": "0xf73d9c062fb2c7e3d43fd6f3ac05279f4e84f4229936ee3a069207319e9e5637",
+        "priceVersion": 1
+      },
+      "leaf": "0x6a6428fc10b5122b058001aa8f593d7a2afd085f7ac1b776249eb406ef54160e",
+      "proof": null,
+      "root": null,
+      "epoch_status": "open",
+      "anchor_tx": null
+    }
+  },
+  "keys": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "id": "d3c0b2c5-4f14-45de-8e22-839916f17ec4",
+          "name": "fixture",
+          "prefix": "vl_dfc1…bcb9",
+          "scopes": [
+            "inference",
+            "jobs"
+          ],
+          "models": [],
+          "cap": null,
+          "spent": {
+            "micro": "12",
+            "usd": 0.000012
+          },
+          "reserved": {
+            "micro": "0",
+            "usd": 0
+          },
+          "rate_limit_rpm": null,
+          "expires_at": null,
+          "revoked_at": null,
+          "last_used_at": "2026-11-27T00:32:59.366Z",
+          "created_at": "2026-11-27T00:32:58.690Z"
+        }
+      ]
+    }
+  },
+  "keyCreate": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "c3f7f06d-aa5c-4c50-9919-da8d5686b992",
+      "key": "vl_d085e4020bf417c37751d6598b38b5dc777a7fb29e6819ea",
+      "prefix": "vl_d085…19ea",
+      "note": "Store this key now. It is not shown again."
+    }
+  },
+  "models": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "object": "list",
+      "data": [
+        {
+          "id": "suno-v6-mini",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Suno",
+          "hollow": {
+            "name": "Suno V6 Mini",
+            "kind": "audio",
+            "tier": "anonymized",
+            "context": null,
+            "vision": false,
+            "tools": false,
+            "free_trial": false,
+            "unit": "song",
+            "price_version": 1,
+            "price": {
+              "per_unit": 0.09
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": false
+          }
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Anthropic",
+          "hollow": {
+            "name": "Claude Haiku 5.5",
+            "kind": "chat",
+            "tier": "anonymized",
+            "context": 95000,
+            "vision": true,
+            "tools": true,
+            "free_trial": false,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 0.12,
+              "output_per_1m": 0.6
+            },
+            "list_price": {
+              "input_per_1m": 0.1,
+              "output_per_1m": 0.5
+            },
+            "list_source": "platform.claude.com pricing (cached 2026-11-03)",
+            "available": false
+          }
+        },
+        {
+          "id": "claude-opus-5.5",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Anthropic",
+          "hollow": {
+            "name": "Claude Opus 5.5",
+            "kind": "chat",
+            "tier": "anonymized",
+            "context": 1000000,
+            "vision": true,
+            "tools": true,
+            "free_trial": false,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 4.8,
+              "output_per_1m": 24
+            },
+            "list_price": {
+              "input_per_1m": 4,
+              "output_per_1m": 20
+            },
+            "list_source": "platform.claude.com pricing (cached 2026-11-03)",
+            "available": false
+          }
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Anthropic",
+          "hollow": {
+            "name": "Claude Sonnet 5.5",
+            "kind": "chat",
+            "tier": "anonymized",
+            "context": 1000000,
+            "vision": true,
+            "tools": true,
+            "free_trial": false,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 2.4,
+              "output_per_1m": 12
+            },
+            "list_price": {
+              "input_per_1m": 2,
+              "output_per_1m": 10
+            },
+            "list_source": "platform.claude.com pricing (cached 2026-11-03)",
+            "available": false
+          }
+        },
+        {
+          "id": "hollow-echo",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Hollow",
+          "hollow": {
+            "name": "Hollow Echo (dev)",
+            "kind": "chat",
+            "tier": "anonymized",
+            "context": 32000,
+            "vision": false,
+            "tools": true,
+            "free_trial": true,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 0.05,
+              "output_per_1m": 0.2
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": true
+          }
+        },
+        {
+          "id": "hollow-echo-pro",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Hollow",
+          "hollow": {
+            "name": "Hollow Echo Pro (dev)",
+            "kind": "chat",
+            "tier": "anonymized",
+            "context": 32000,
+            "vision": false,
+            "tools": false,
+            "free_trial": false,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 1,
+              "output_per_1m": 3
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": true
+          }
+        },
+        {
+          "id": "hollow-sealed-echo",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Hollow",
+          "hollow": {
+            "name": "Hollow Sealed Echo (dev TEE)",
+            "kind": "chat",
+            "tier": "sealed",
+            "context": 32000,
+            "vision": false,
+            "tools": false,
+            "free_trial": false,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 0.5,
+              "output_per_1m": 1.5
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": true
+          }
+        },
+        {
+          "id": "hollow-embed",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Hollow",
+          "hollow": {
+            "name": "Hollow Embed (dev)",
+            "kind": "embedding",
+            "tier": "anonymized",
+            "context": 8192,
+            "vision": false,
+            "tools": false,
+            "free_trial": true,
+            "unit": null,
+            "price_version": 1,
+            "price": {
+              "input_per_1m": 0.02,
+              "output_per_1m": 0
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": true
+          }
+        },
+        {
+          "id": "hollow-image",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Hollow",
+          "hollow": {
+            "name": "Hollow Image (dev)",
+            "kind": "image",
+            "tier": "anonymized",
+            "context": null,
+            "vision": false,
+            "tools": false,
+            "free_trial": true,
+            "unit": "image",
+            "price_version": 1,
+            "price": {
+              "per_unit": 0.004
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": true
+          }
+        },
+        {
+          "id": "z-image",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Alibaba",
+          "hollow": {
+            "name": "Z-Image",
+            "kind": "image",
+            "tier": "anonymized",
+            "context": null,
+            "vision": false,
+            "tools": false,
+            "free_trial": false,
+            "unit": "image",
+            "price_version": 1,
+            "price": {
+              "per_unit": 0.006
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": false
+          }
+        },
+        {
+          "id": "seedance-2-fast",
+          "object": "model",
+          "created": 0,
+          "owned_by": "ByteDance",
+          "hollow": {
+            "name": "Seedance 2.0 Fast",
+            "kind": "video",
+            "tier": "anonymized",
+            "context": null,
+            "vision": false,
+            "tools": false,
+            "free_trial": false,
+            "unit": "second",
+            "price_version": 1,
+            "price": {
+              "per_unit": 0.16
+            },
+            "list_price": null,
+            "list_source": null,
+            "available": false
+          }
+        }
+      ]
+    }
+  },
+  "status": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "build": "dev",
+      "models": [
+        {
+          "id": "suno-v6-mini",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "kie",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "anthropic",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "claude-opus-5.5",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "anthropic",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "anthropic",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "hollow-echo",
+          "available": true,
+          "hosts": [
+            {
+              "adapter": "mock",
+              "configured": true,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "hollow-echo-pro",
+          "available": true,
+          "hosts": [
+            {
+              "adapter": "mock",
+              "configured": true,
+              "circuit_open": false
+            },
+            {
+              "adapter": "mock",
+              "configured": true,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "hollow-sealed-echo",
+          "available": true,
+          "hosts": [
+            {
+              "adapter": "sealed",
+              "configured": true,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "hollow-embed",
+          "available": true,
+          "hosts": [
+            {
+              "adapter": "mock",
+              "configured": true,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "hollow-image",
+          "available": true,
+          "hosts": [
+            {
+              "adapter": "mockmedia",
+              "configured": true,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "z-image",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "kie",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        },
+        {
+          "id": "seedance-2-fast",
+          "available": false,
+          "hosts": [
+            {
+              "adapter": "kie",
+              "configured": false,
+              "circuit_open": false
+            }
+          ]
+        }
+      ],
+      "chains": [],
+      "last_epoch": null,
+      "queues": []
+    }
+  },
+  "trialStatus": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "enabled": true,
+      "started": false,
+      "chat_left": 0,
+      "media_left": 0,
+      "shared_budget": {
+        "total": {
+          "micro": "5000000",
+          "usd": 5
+        },
+        "used": {
+          "micro": "0",
+          "usd": 0
+        }
+      },
+      "resets_at": "2026-11-27T24:00:00Z"
+    }
+  },
+  "trialChallenge": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "cfa24d27-8a8b-48b2-911a-fa521626ef25",
+      "salt": "69de2848be5144e2c234e4c61219d354",
+      "bits": 4,
+      "algorithm": "sha256(salt + nonce) must start with `bits` zero bits"
+    }
+  },
+  "withdrawals": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": []
+    }
+  },
+  "withdrawCreate": {
+    "status": 400,
+    "headers": {},
+    "body": {
+      "error": {
+        "message": "amount_usd: Invalid input",
+        "type": "invalid_request_error",
+        "code": "invalid_request",
+        "param": "amount_usd"
+      }
+    }
+  },
+  "epochs": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "anchor_contract": null,
+      "data": []
+    }
+  },
+  "rewards": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": []
+    }
+  },
+  "mediaCreate": {
+    "status": 202,
+    "headers": {},
+    "body": {
+      "id": "job_c73785edf518d0d384de21a9",
+      "status": "queued",
+      "held": {
+        "micro": "4000",
+        "usd": 0.004
+      },
+      "poll_url": "/v1/media/jobs/job_c73785edf518d0d384de21a9",
+      "events_url": "/v1/media/jobs/job_c73785edf518d0d384de21a9/events"
+    }
+  },
+  "mediaJob": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "job_c73785edf518d0d384de21a9",
+      "model": "hollow-image",
+      "kind": "image",
+      "status": "queued",
+      "progress": 0,
+      "error": null,
+      "created_at": "2026-11-27T00:32:59.612Z",
+      "content_url": null,
+      "content_expires_at": null
+    }
+  },
+  "orgCreate": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "59d64e4b-4896-4094-85a7-872f95a1bd70",
+      "name": "Fixture Labs",
+      "role": "owner"
+    }
+  },
+  "orgs": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "id": "59d64e4b-4896-4094-85a7-872f95a1bd70",
+          "name": "Fixture Labs",
+          "role": "owner",
+          "created_at": "2026-11-27T00:32:59.620Z"
+        }
+      ]
+    }
+  },
+  "members": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "account_id": "b0a201e7-35f8-44f8-abf9-cfbc6d37e281",
+          "role": "owner",
+          "created_at": "2026-11-27T00:32:59.620Z",
+          "address": "0xedef3aa0b893d4737ccaac5b58de7854c10eea01"
+        }
+      ]
+    }
+  },
+  "webhookCreate": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "d58c6a89-9f7b-4d23-ba71-b388f7fc03ef",
+      "url": "https://example.com/hook",
+      "events": [
+        "job.succeeded"
+      ],
+      "secret": "whsec_9cbb4305580ee3ade647522096c718c0312e4f796cff1893"
+    }
+  },
+  "webhooks": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "job_webhook_secret": "whsec_06128d0b65b848ae63ab494ac073ea55e02687148e8db31303b1ff19b50a9bd3",
+      "events": [
+        "job.succeeded",
+        "job.failed",
+        "deposit.credited",
+        "withdrawal.ready",
+        "withdrawal.executed"
+      ],
+      "data": [
+        {
+          "id": "d58c6a89-9f7b-4d23-ba71-b388f7fc03ef",
+          "url": "https://example.com/hook",
+          "events": [
+            "job.succeeded"
+          ],
+          "active": true,
+          "created_at": "2026-11-27T00:32:59.662Z"
+        }
+      ]
+    }
+  },
+  "attestation": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "attestation": {
+        "providerId": "mock-tee",
+        "measurement": "0x0ab7303853ee6d51ad099c0a7cd8b7b156f8b6fde4c9d42280a6e2a0c9c17f78",
+        "enclavePublicKey": "JqC23lKZRNyjWUM1Btd8DLcOtGI4SlMIKgvnLP5YenA=",
+        "enclaveSigner": "0xC28CE83c33bC305B2BfBd687dD84c134F1698994",
+        "issuedAt": 1795739579,
+        "vendorSignature": "0x915bcc4e809d8b5b9f0f50d51bad29c3fd561c6c6875e48e12c89e6d2c5591e32b3c75bc1e0250e9a8616017c63b3c8425c59fe5282e274573c2e999bf1f9cc51b"
+      },
+      "trusted": {
+        "vendors": [
+          "0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+        ],
+        "measurements": [
+          "0x0ab7303853ee6d51ad099c0a7cd8b7b156f8b6fde4c9d42280a6e2a0c9c17f78"
+        ]
+      },
+      "how_to_verify": "recover the signer of attestationDigest(report) from vendorSignature; it must be a trusted vendor, and measurement must be allow-listed"
+    }
+  },
+  "adminOverview": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "ledger": {
+        "ok": true,
+        "unbalanced": 0,
+        "drift": 0,
+        "negative": 0
+      },
+      "platform": {
+        "revenue": {
+          "micro": "15",
+          "usd": 0.000015
+        },
+        "overage_absorbed": {
+          "micro": "0",
+          "usd": 0
+        },
+        "reorg_loss": {
+          "micro": "0",
+          "usd": 0
+        },
+        "promo_given": {
+          "micro": "0",
+          "usd": 0
+        },
+        "rewards_paid": {
+          "micro": "0",
+          "usd": 0
+        }
+      },
+      "review": {
+        "deposits": 0,
+        "inflows": 0
+      },
+      "dead_jobs": 0,
+      "open_holds": 1
+    }
+  },
+  "adminDeposits": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": []
+    }
+  },
+  "adminInflows": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": []
+    }
+  },
+  "adminDead": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": []
+    }
+  },
+  "adminAudit": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "data": [
+        {
+          "id": "1",
+          "actor": "b0a201e7-35f8-44f8-abf9-cfbc6d37e281",
+          "action": "org.create",
+          "target": "59d64e4b-4896-4094-85a7-872f95a1bd70",
+          "before": null,
+          "after": {
+            "name": "Fixture Labs"
+          },
+          "at": "2026-11-27T00:32:59.622Z"
+        }
+      ]
+    }
+  },
+  "error401": {
+    "status": 401,
+    "headers": {},
+    "body": {
+      "error": {
+        "message": "Sign in first",
+        "type": "authentication_error",
+        "code": "unauthenticated"
+      }
+    }
+  },
+  "error400": {
+    "status": 200,
+    "headers": {},
+    "body": {
+      "id": "c421b552-03a2-40eb-9e5c-8495afc88371",
+      "key": "vl_c1b154c615f25205b1302c8d77289b1cbcbbf79f3918e1f7",
+      "prefix": "vl_c1b1…e1f7",
+      "note": "Store this key now. It is not shown again."
+    }
+  }
+}

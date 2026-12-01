@@ -1,0 +1,59 @@
+{
+  "fetchedAt": "2026-11-30T14:02:13.601Z",
+  "chat": 17,
+  "makers": {
+    "Anthropic": [
+      "Claude Fable 5.2",
+      "Claude Haiku 5.5",
+      "Claude Opus 5",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5",
+      "Claude Sonnet 5.5"
+    ],
+    "Google": [
+      "Gemini 3.5 Flash",
+      "Gemini 3.5 Flash-Lite",
+      "Gemini 3.6 Flash",
+      "Gemini 3 Flash"
+    ],
+    "Poolside": [
+      "Laguna XS 2.1"
+    ],
+    "MiniMax": [
+      "MiniMax M3.1 Flash"
+    ],
+    "NVIDIA": [
+      "Nemotron 3.5 Bolt",
+      "Nemotron 3.5 Lightning",
+      "Nemotron 3.5 Super VL",
+      "Nemotron 3 Nano Omni",
+      "Nemotron 3 Ultra"
+    ]
+  },
+  "image": 3,
+  "video": 2,
+  "music": 1,
+  "trialChats": 30,
+  "trialMedia": 5,
+  "sample": {
+    "id": "nemotron-3.5-bolt",
+    "name": "Nemotron 3.5 Bolt"
+  },
+  "outgoing": {
+    "host": "integrate.api.nvidia.com",
+    "path": "/v1/chat/completions",
+    "auth": "Bearer <pooled key, the same for every user>",
+    "upstreamModel": "nvidia/nemotron-3.5-bolt-e4b",
+    "notSent": [
+      "your IP address",
+      "your API key or session",
+      "your wallet address",
+      "the `user` field",
+      "request headers"
+    ],
+    "dropped": [
+      "user",
+      "metadata"
+    ]
+  }
+}

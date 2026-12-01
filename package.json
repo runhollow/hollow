@@ -1,0 +1,45 @@
+{
+  "name": "hollow",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx scripts/dev.ts",
+    "api": "node --env-file-if-exists=.env --import tsx apps/api/src/main.ts",
+    "worker": "node --env-file-if-exists=.env --import tsx apps/worker/src/main.ts",
+    "indexer": "node --env-file-if-exists=.env --import tsx apps/indexer/src/main.ts",
+    "signer": "node --env-file-if-exists=.env.signer --import tsx apps/signer/src/main.ts",
+    "migrate": "node --env-file-if-exists=.env --import tsx packages/db/src/cli.ts",
+    "openapi": "node --import tsx scripts/openapi.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@electric-sql/pglite": "^0.6.0",
+    "@fastify/cookie": "^11.1.5",
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0",
+    "@openzeppelin/merkle-tree": "^1.0.8",
+    "@scure/bip32": "^2.4.0",
+    "@scure/bip39": "^2.4.0",
+    "fastify": "^5.12.8",
+    "js-tiktoken": "^1.0.21",
+    "pg": "^8.23.1",
+    "viem": "^2.58.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
