@@ -126,12 +126,13 @@ export function Dock({ always = false }: { always?: boolean }) {
 }
 
 // ---------- 1. the portal in, statements inside the tunnel ----------
-/** the contract address set in /admin; nothing shows until one is set */
+/** the contract address set in /admin; "Coming soon" until one is set */
 function Ca() {
   const site = useSite().data;
   const [copied, setCopied] = useState(false);
   const ca = site?.ca;
-  if (!ca) return null;
+  if (!site) return null;
+  if (!ca) return <div className="v2-ca"><b>{site.label || "CA"}</b><span>Coming soon</span></div>;
   const href = /^0x/.test(ca) && CHAINS[0] ? explorerAddress(CHAINS[0].id, ca) : null;
   return (
     <div className="v2-ca">

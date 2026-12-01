@@ -238,6 +238,7 @@ button.v2-send:focus-visible { outline: 2px solid var(--orange); outline-offset:
 .v2-ca { display: flex; align-items: center; gap: 10px; width: fit-content; max-width: min(100%, 560px); margin: 22px auto 0; box-sizing: border-box; padding: 6px 6px 6px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(5, 6, 7, .55); backdrop-filter: blur(8px); font-size: 13px; pointer-events: auto; }
 .v2-ca b { color: var(--orange); font-weight: 500; }
 .v2-ca a, .v2-ca code { flex: 1 1 auto; font-family: ui-monospace, monospace; color: #eef0ec; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.v2-ca span { color: #9aa59f; padding-right: 10px; }
 .v2-ca button { flex: none; padding: 6px 12px; border: 0; border-radius: 999px; background: #eef0ec; color: #0d1012; font: inherit; cursor: pointer; }
 .v2-ca button:hover { background: var(--orange); color: #fff; }
 .v2-social { display: flex; gap: 8px; }
