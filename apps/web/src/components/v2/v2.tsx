@@ -7,7 +7,8 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { Mark } from "@/components/brand";
 import { post } from "@/lib/api/client";
 import type { Outgoing } from "@/lib/api/types";
-import { useModels, useStatus } from "@/lib/queries";
+import { CHAINS, explorerAddress } from "@/lib/chains";
+import { useModels, useSite, useStatus } from "@/lib/queries";
 import { InstallButtons } from "./install";
 import { edge, led, loadMask, portal, type GlyphName, type LedContent, type Prog } from "./scenes";
 
@@ -125,6 +126,22 @@ export function Dock({ always = false }: { always?: boolean }) {
 }
 
 // ---------- 1. the portal in, statements inside the tunnel ----------
+/** the contract address set in /admin; nothing shows until one is set */
+function Ca() {
+  const site = useSite().data;
+  const [copied, setCopied] = useState(false);
+  const ca = site?.ca;
+  if (!ca) return null;
+  const href = /^0x/.test(ca) && CHAINS[0] ? explorerAddress(CHAINS[0].id, ca) : null;
+  return (
+    <div className="v2-ca">
+      <b>{site?.label || "CA"}</b>
+      {href ? <a href={href} target="_blank" rel="noreferrer">{ca}</a> : <code>{ca}</code>}
+      <button type="button" onClick={() => navigator.clipboard?.writeText(ca).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1400); })}>{copied ? "Copied" : "Copy"}</button>
+    </div>
+  );
+}
+
 function Hero({ f }: { f: Facts }) {
   const lines: [string, string][] = [
     ["The model reads your prompt.", "It never learns who sent it."],
@@ -140,6 +157,7 @@ function Hero({ f }: { f: Facts }) {
         <Portal mode="in" prog={prog} />
         <div className="v2-hero-copy">
           <h1 className="v2-h1">Ask any model.<br /><em>Stay nameless.</em></h1>
+          <Ca />
         </div>
         <div className="v2-tun">
           {lines.map(([a, b], i) => (
@@ -439,11 +457,29 @@ hollow "your question"`}</code></pre>
   );
 }
 
+const SOCIAL: [string, string, string][] = [
+  ["X", "https://x.com/runhollow_ai", "M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"],
+  ["GitHub", "https://github.com/runhollow/hollow", "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.93.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"],
+  ["npm", "https://www.npmjs.com/package/hollow-ai", "M1.763 0C.786 0 0 .786 0 1.763v20.474C0 23.214.786 24 1.763 24h20.474c.977 0 1.763-.786 1.763-1.763V1.763C24 .786 23.214 0 22.237 0zM5.13 5.323l13.837.019-.009 13.836h-3.464l.01-10.382h-3.456L12.04 19.17H5.113z"],
+];
+
+export function Social() {
+  return (
+    <div className="v2-social">
+      {SOCIAL.map(([k, href, d]) => (
+        <a key={k} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Hollow on ${k}`} title={k}>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path d={d} fill="currentColor" /></svg>
+        </a>
+      ))}
+    </div>
+  );
+}
+
 export function Foot() {
   return (
     <footer className="v2-foot">
       <div className="v2-wrap v2-foot-in">
-        <div className="v2-foot-brand"><Device content={{ glyph: "eye" }} label="Hollow" size="s" /><p><Mark size={18} /> Hollow</p></div>
+        <div className="v2-foot-brand"><Device content={{ glyph: "eye" }} label="Hollow" size="s" /><p><Mark size={18} /> Hollow</p><Social /></div>
         <nav aria-label="Product"><b>Product</b><Link href="/chat">Chat</Link><Link href="/models">Models</Link><Link href="/app">Console</Link></nav>
         <nav aria-label="Trust"><b>Trust</b><Link href="/proof">Proof</Link><Link href="/status">Status</Link><Link href="/docs">Docs</Link></nav>
         <nav aria-label="Get"><b>Get</b><Link href="/#get">Install the app</Link><Link href="/#get">Terminal</Link></nav>

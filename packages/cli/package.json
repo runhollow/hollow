@@ -3,9 +3,25 @@
   "version": "0.1.0",
   "description": "Ask any model from your terminal through Hollow, a private AI gateway. Your IP, key and wallet stay with you.",
   "type": "module",
-  "bin": { "hollow": "bin/hollow.js" },
-  "files": ["bin", "pow.js", "README.md"],
-  "engines": { "node": ">=18.17" },
-  "scripts": { "test": "node --test" },
-  "license": "MIT"
+  "bin": {
+    "hollow": "bin/hollow.js"
+  },
+  "files": [
+    "bin",
+    "pow.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runhollow/hollow.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://runhollow.xyz/docs"
 }

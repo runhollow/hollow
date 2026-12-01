@@ -235,6 +235,14 @@ button.v2-send:focus-visible { outline: 2px solid var(--orange); outline-offset:
 .v2-foot-in { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 24px; }
 .v2-foot-brand { display: grid; gap: 14px; justify-items: start; }
 .v2-foot-brand p { display: flex; gap: 10px; align-items: center; color: #eef0ec; font-weight: 500; font-size: 18px; }
+.v2-ca { display: flex; align-items: center; gap: 10px; width: fit-content; max-width: min(100%, 560px); margin: 22px auto 0; box-sizing: border-box; padding: 6px 6px 6px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(5, 6, 7, .55); backdrop-filter: blur(8px); font-size: 13px; pointer-events: auto; }
+.v2-ca b { color: var(--orange); font-weight: 500; }
+.v2-ca a, .v2-ca code { flex: 1 1 auto; font-family: ui-monospace, monospace; color: #eef0ec; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.v2-ca button { flex: none; padding: 6px 12px; border: 0; border-radius: 999px; background: #eef0ec; color: #0d1012; font: inherit; cursor: pointer; }
+.v2-ca button:hover { background: var(--orange); color: #fff; }
+.v2-social { display: flex; gap: 8px; }
+.v2-social a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 999px; border: 1px solid rgba(238, 240, 236, .16); color: #eef0ec; transition: background .2s, color .2s, border-color .2s; }
+.v2-social a:hover { background: var(--orange, #ff5a1f); border-color: transparent; color: #fff; }
 .v2-foot nav { display: grid; gap: 10px; align-content: start; }
 .v2-foot nav b { color: #eef0ec; font-weight: 500; }
 .v2-foot nav a:hover { color: #fff; }
