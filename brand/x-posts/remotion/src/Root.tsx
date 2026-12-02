@@ -5,6 +5,7 @@ import { FreeChat } from "./FreeChat";
 import { Sealed } from "./Sealed";
 import { LaunchCA, type LaunchProps } from "./LaunchCA";
 import { HollowPosts } from "./h/HollowRoot";
+import { BlackPosts } from "./h/black";
 
 const base = { fps: 30, width: 1920, height: 1080 };
 export const Root: React.FC = () => (
@@ -14,5 +15,6 @@ export const Root: React.FC = () => (
     <Composition id="v3-launch-ca" component={LaunchCA as React.FC<LaunchProps>} durationInFrames={450} defaultProps={{ ca: "" }} {...base} />
     <Composition id="v4-sealed" component={Sealed} durationInFrames={600} {...base} />
     <HollowPosts />
+    <BlackPosts />
   </>
 );
