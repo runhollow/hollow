@@ -1,7 +1,7 @@
 # Hollow on Elysium: launch posts for X
 
 Captions only (no new renders). Each one is under 280 characters. Reuse the 1920x1080 art from `images/` and `videos/` where a post names one.
-The CA is the one set in runhollow.xyz/admin: `0xf26ca926d5788fa064334b9262ed5b47d1b44efb`. Before posting, check that it matches the address on the launchpad.
+Every `<CA>` below is a placeholder: paste the new address before posting, and set the same one in runhollow.xyz/admin.
 The facts come from runhollow.xyz on 2 Dec 2026: 23 models, a free trial of 30 chats and 5 media a day.
 Nothing here promises price, returns, or token uses the product doesn't have. Keep it that way.
 
@@ -10,7 +10,7 @@ Nothing here promises price, returns, or token uses the product doesn't have. Ke
 **E01 · pin** · art: `videos/A01.mp4`
 Hollow is launching on Elysium.
 A private gateway to AI models: the model reads your prompt, your IP, key and wallet stop at the gateway.
-CA: 0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+CA: <CA>
 runhollow.xyz
 
 **E02** · art: `images/A08.png`
@@ -27,7 +27,7 @@ github.com/runhollow/hollow
 What we won't claim: the token doesn't make your prompts more private, and holding it isn't required to use Hollow. The free trial stays free.
 
 **E06 · safety**
-Only one CA is ours: 0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+Only one CA is ours: <CA>
 It's always on runhollow.xyz, under the headline. If an address doesn't match the site, it isn't Hollow. We will never DM you first.
 
 ## Around launch
@@ -37,7 +37,7 @@ Tomorrow: Hollow on Elysium.
 The CA goes up on runhollow.xyz and here, nowhere else. Until then, any "Hollow CA" you see is fake.
 
 **E08 · launch +1h**
-Hollow is live on Elysium. Check the CA on runhollow.xyz before you buy: 0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+Hollow is live on Elysium. Check the CA on runhollow.xyz before you buy: <CA>
 
 **E09 · launch +1 day** · art: `videos/A03.mp4`
 Came for the chart? Stay for the product. Open runhollow.xyz, type a question and press Enter. No account, no wallet, no email.

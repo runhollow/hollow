@@ -4,7 +4,7 @@
 import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { Mark } from "@/components/brand";
 
-const CA = "0xf26ca926d5788fa064334b9262ed5b47d1b44efb";
+const CA = "in the caption ↓"; // the address goes in the post text, so the card never goes stale
 type Card = { k: string; h: [string, string?]; sub?: string; strike?: string[]; code?: string[]; ca?: boolean; stats?: [string, string][] };
 const CARDS: Record<string, Card> = {
   "L-B01": { k: "Coming to Elysium", h: ["Ask any model.", "Stay nameless."] },
@@ -18,7 +18,7 @@ const CARDS: Record<string, Card> = {
   "L-B09": { k: "Stay safe", h: ["One CA.", "One source."], sub: "The real CA goes up on runhollow.xyz and @runhollow_ai only. Nobody from Hollow DMs first." },
   "L-B10": { k: "Tomorrow", h: ["Hollow on", "Elysium."], sub: "runhollow.xyz" },
   "L-A01": { k: "Live on Elysium", h: ["Hollow", "is live."], ca: true },
-  "L-A02": { k: "Check before you buy", h: ["Verify", "the CA."], ca: true, sub: "Ours is under the headline on runhollow.xyz." },
+  "L-A02": { k: "Check before you buy", h: ["Verify", "the CA."], ca: true, sub: "It has to match the one under the headline on runhollow.xyz." },
   "L-A03": { k: "Use it", h: ["Type. Enter.", "You're in."], sub: "Ask from the homepage and land in the chat. No account." },
   "L-A04": { k: "How it works", h: ["Prompt first.", "Name never."], strike: ["IP address", "API key", "Wallet"] },
   "L-A05": { k: "Hollow CLI", h: ["Ask from", "your shell."], code: ["$ hollow login", "$ hollow \"your question\""] },

@@ -2,7 +2,7 @@
 
 10 before launch (L-B01–L-B10) and 10 after (L-A01–L-A10). Every post has a 1600x900 PNG in `launch/` drawn in the site's black look.
 Facts from runhollow.xyz on 2 Dec 2026: 23 models from 10 labs (17 chat, 3 image, 2 video, 1 music), a free trial of 30 chats and 5 media a day.
-CA (from /admin): `0xf26ca926d5788fa064334b9262ed5b47d1b44efb`. Check that it matches the launchpad before posting.
+CA: every `<CA>` below is a placeholder. Paste the new address there before posting; the cards and the CA video say "CA in caption", so they don't need re-rendering. Set the same address in runhollow.xyz/admin.
 Every caption is under 280 characters. No price talk, no promised returns, no token uses the product doesn't have.
 Source of the images: `launch/cards.tsx` (render steps are at the top of the file).
 
@@ -49,12 +49,12 @@ runhollow.xyz
 
 **L-A01 · pin** · `launch/L-A01.png`
 Hollow is live on Elysium.
-CA: 0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+CA: <CA>
 Ask any model, stay nameless at runhollow.xyz
 
 **L-A02** · `launch/L-A02.png`
 Check the CA before you buy. The one that's ours is under the headline on runhollow.xyz:
-0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+<CA>
 
 **L-A03** · `launch/L-A03.png`
 Came for the chart? Use the product. Open runhollow.xyz, type a question, press Enter. You're in the chat with no account.
@@ -97,5 +97,5 @@ What leaves your device when you ask an AI? With Hollow, your IP, key, wallet an
 
 **V-CA · launch day, pin** · `launch/videos/k-ca.mp4` (12 s)
 Hollow is live on Elysium.
-CA: 0xf26ca926d5788fa064334b9262ed5b47d1b44efb
+CA: <CA>
 The only real one is under the headline on runhollow.xyz

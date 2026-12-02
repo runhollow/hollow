@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Composition, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Mark, clamp, ez } from "./kit";
 
-export const CA = "0xf26ca926d5788fa064334b9262ed5b47d1b44efb";
+export const CA = "IN THE CAPTION ↓"; // the address itself goes in the post text, so the video never goes stale
 const PX = "PX, monospace", BODY = "IN, ui-sans-serif, sans-serif", MONO = "ui-monospace, 'Cascadia Mono', Consolas, monospace";
 const MUTE = "#9b9b9b", GREY = "#6f6f6f", DASH = "1px dashed rgba(255,255,255,.28)";
 
@@ -91,12 +91,10 @@ const Center: React.FC<{ top: number; children: React.ReactNode; gap?: number }>
   <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", flexDirection: "column", alignItems: "center", gap }}>{children}</div>
 );
 
-// ---------- V1: the CA (12 s) ----------
+// ---------- V1: the CA, pointing at the caption (12 s) ----------
 export const VCA: React.FC = () => {
   const f = useCurrentFrame();
-  const typed = Math.max(0, Math.min(CA.length, Math.floor((f - 150) / 1.5)));
-  const copied = f >= 250;
-  const press = f >= 244 && f < 252;
+  const typed = Math.max(0, Math.min(CA.length, Math.floor((f - 160) / 2.5)));
   return (
     <AbsoluteFill style={{ background: "#000", color: "#fff" }}>
       <Ground cy={250} />
@@ -104,16 +102,15 @@ export const VCA: React.FC = () => {
       <Center top={400}>
         <Kicker at={34}>Live on Elysium</Kicker>
         <PxType text="HOLLOW IS LIVE." at={44} />
-        <PxType text="CHECK THE CA." at={84} color={GREY} />
+        <PxType text="CA IN CAPTION." at={84} color={GREY} />
       </Center>
       <div style={{ position: "absolute", left: 0, right: 0, top: 750, display: "flex", justifyContent: "center", opacity: ez(f, 136, 150), transform: `translateY(${interpolate(ez(f, 136, 156), [0, 1], [24, 0])}px)` }}>
         <div style={{ display: "flex", alignItems: "stretch", border: DASH, fontSize: 34 }}>
           <b style={{ padding: "22px 28px", fontFamily: BODY, borderRight: DASH }}>CA</b>
-          <code style={{ padding: "22px 28px", fontFamily: MONO, color: "#e6e6e6", width: 920, whiteSpace: "pre" }}>{CA.slice(0, typed)}<span style={{ opacity: typed < CA.length ? 1 : 0 }}>▌</span></code>
-          <span style={{ padding: "22px 28px", fontFamily: BODY, fontWeight: 700, letterSpacing: ".08em", borderLeft: DASH, background: copied ? "#fff" : press ? "rgba(255,255,255,.2)" : "transparent", color: copied ? "#000" : "#fff", minWidth: 150, textAlign: "center" }}>{copied ? "COPIED" : "COPY"}</span>
+          <code style={{ padding: "22px 28px", fontFamily: MONO, color: "#e6e6e6", minWidth: 420, whiteSpace: "pre" }}>{CA.slice(0, typed)}<span style={{ opacity: typed < CA.length ? 1 : 0 }}>▌</span></code>
         </div>
       </div>
-      <p style={{ position: "absolute", left: 0, right: 0, top: 880, margin: 0, textAlign: "center", fontFamily: BODY, fontSize: 28, color: "#c4c4c4", opacity: ez(f, 270, 290) }}>The only real one is under the headline on <span style={{ color: "#fff" }}>runhollow.xyz</span></p>
+      <p style={{ position: "absolute", left: 0, right: 0, top: 880, margin: 0, textAlign: "center", fontFamily: BODY, fontSize: 28, color: "#c4c4c4", opacity: ez(f, 270, 290) }}>Check it matches the one on <span style={{ color: "#fff" }}>runhollow.xyz</span> before you buy</p>
       <Foot at={20} />
       <AbsoluteFill style={{ background: "#000", opacity: interpolate(f, [345, 360], [0, 1], clamp) }} />
     </AbsoluteFill>
