@@ -11,7 +11,7 @@ import { SocialIcons, SocialLinks } from "@/components/social";
 import { betaFeature } from "@/lib/beta";
 import { post } from "@/lib/api/client";
 import type { Model, Outgoing, Status } from "@/lib/api/types";
-import { CHAINS, chainCfg, explorerAddress } from "@/lib/chains";
+import { CHAINS, chainCfg } from "@/lib/chains";
 import { useEpochs, useModels, useSite, useStatus, useTrialStatus } from "@/lib/queries";
 import { Ask } from "./ask";
 import { GlowGrid } from "./glow";
@@ -128,10 +128,10 @@ function Nav({ base = "" }: { base?: string }) {
 
 // ---------- hero ----------
 function Hero({ f }: { f: Facts }) {
-  // the CA is whatever the operator set in /admin; nothing shows until one is set
+  // the CA is whatever the operator set in /admin ("Coming soon" until then); plain text, since the token lives on
+  // Elysium and CHAINS[0] is the deposit chain, whose explorer would be the wrong one
   const site = useSite().data;
   const ca = site?.ca ?? null;
-  const caHref = ca && /^0x/.test(ca) && CHAINS[0] ? explorerAddress(CHAINS[0].id, ca) : null;
   const [copied, setCopied] = useState(false);
   const mark = useRef<HTMLSpanElement>(null);
   return (
@@ -150,10 +150,11 @@ function Hero({ f }: { f: Facts }) {
           <li>Stripped before the host</li><li><s>IP address</s></li><li><s>API key</s></li><li><s>Wallet</s></li><li><s>Headers</s></li>
           <li><a href="#preview" className="sc-link">See what leaves</a></li>
         </ul>
+        {site && !ca && <div className="sc-ca sc-up" style={css({ "--d": "420ms" })}><span>{site.label || "CA"}</span><code>Coming soon</code></div>}
         {ca && (
           <div className="sc-ca sc-up" style={css({ "--d": "420ms" })}>
             <span>{site?.label || "CA"}</span>
-            {caHref ? <a href={caHref} target="_blank" rel="noreferrer">{ca}</a> : <code>{ca}</code>}
+            <code>{ca}</code>
             <button type="button" onClick={() => { navigator.clipboard?.writeText(ca).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1400); }); }}>{copied ? "Copied" : "Copy"}</button>
           </div>
         )}
